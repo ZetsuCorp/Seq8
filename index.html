@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>8Seq – Trait Engine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div id="controller">
+    <label>
+      <input type="checkbox" id="colorToggle">
+      Color Trait
+    </label><br>
+    
+    <label>
+      <input type="checkbox" id="spawnerToggle">
+      Spawner Trait
+    </label><br>
+    
+    <label>
+      <input type="checkbox" id="positionToggle">
+      Position Trait
+    </label><br>
+    
+    <label>
+      <input type="checkbox" id="orientationToggle">
+      Orientation Trait
+    </label><br>
+    
+    <label>
+      <input type="checkbox" id="copyToggle">
+      Copy 
+    </label><br>
+    
+    <label>
+    <input type="checkbox" id="transformToggle">
+    Transform Trait
+  </label><br>
+  </div>
+
+  <!-- Spawner Element -->
+  <div id="spawner" class="hidden">
+    <div class="x-button">×</div>
+  </div>
+
+  <div id="step-counter">Steps: 0</div>
+<div id="clone-counter">Clones: 0</div>
+
+  <div id="hoverBox" style="
+  position: absolute;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 12px;
+  pointer-events: none;
+  display: none;
+  z-index: 1000;
+  transition: opacity 0.2s ease;
+"></div>
+
+  
+  
+
+<div id="id-container">
+  <strong>ID:</strong> —<br>
+  <strong>CL:</strong> —<br>
+  <strong>P:</strong> —<br>
+  <strong>O:</strong> —<br>
+  <strong>CC:</strong> —
+</div>
+
+<div id="locator-ui" style="
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  background: linear-gradient(145deg, #001f1f, #003333);
+  color: #00ffe7;
+  padding: 0.7rem 1.2rem;
+  font-family: 'Courier New', monospace;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  box-shadow:
+    0 0 12px #00ffe744,
+    0 0 4px #00ffe722 inset;
+  z-index: 999;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+">
+  <label for="locator-toggle">🔍</label>
+  <input type="checkbox" id="locator-toggle">
+  <input type="number" id="locator-id" placeholder="Enter ID" style="
+    width: 60px;
+    background: #002222;
+    color: #00ffe7;
+    border: none;
+    border-radius: 15px;
+    padding: 0.2rem 0.4rem;
+    font-family: 'Courier New', monospace;
+  ">
+</div>
+<div id="controls">
+  <button id="playBtn">Play</button>
+  <button id="pauseBtn">Stop</button>
+  <button id="saveBtn">Save</button>
+  <button id="clearBtn">Clear</button>
+  <button id="resetBtn">Reset</button>
+</div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
+
+
